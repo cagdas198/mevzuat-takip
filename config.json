@@ -1,0 +1,92 @@
+{
+  "backfill_days_on_first_run": 30,
+  "site_days": 365,
+  "include_ilan": false,
+  "topics": {
+    "Vergi": [
+      "vergi",
+      "KDV",
+      "harç",
+      "damga",
+      "stopaj",
+      "muhasebe",
+      "vergi usul"
+    ],
+    "SGK ve Sigorta": [
+      "sosyal güvenlik",
+      "SGK",
+      "prim",
+      "sigorta",
+      "emeklilik"
+    ],
+    "İş Sağlığı ve Güvenliği": [
+      "iş sağlığı",
+      "iş güvenliği",
+      "iş kazası",
+      "meslek hastalığı",
+      "İSG"
+    ],
+    "Çalışma ve İstihdam": [
+      "iş kanunu",
+      "asgari ücret",
+      "kıdem",
+      "istihdam",
+      "çalışma izni",
+      "iş sözleşmesi"
+    ],
+    "Enerji": [
+      "enerji",
+      "elektrik",
+      "doğal gaz",
+      "EPDK",
+      "yenilenebilir",
+      "güneş",
+      "rüzgar",
+      "lisans"
+    ],
+    "Gümrük ve Dış Ticaret": [
+      "gümrük",
+      "ithalat",
+      "ihracat",
+      "dış ticaret",
+      "menşe",
+      "ek mali yükümlülük"
+    ],
+    "Yatırım ve Teşvik": [
+      "teşvik",
+      "yatırım",
+      "serbest bölge",
+      "ihracat desteği",
+      "hibe"
+    ],
+    "Yapı ve İmar": [
+      "imar",
+      "yapı denetim",
+      "yapı ruhsat",
+      "iskan",
+      "kentsel dönüşüm"
+    ],
+    "Çevre": [
+      "çevre",
+      "atık",
+      "emisyon",
+      "iklim",
+      "ÇED"
+    ],
+    "Ticaret ve Şirketler": [
+      "ticaret kanunu",
+      "şirket",
+      "anonim",
+      "limited şirket",
+      "e-ticaret",
+      "tüketici"
+    ],
+    "Kişisel Veri ve Bilişim": [
+      "kişisel veri",
+      "KVKK",
+      "siber",
+      "bilgi güvenliği",
+      "elektronik haberleşme"
+    ]
+  }
+}
